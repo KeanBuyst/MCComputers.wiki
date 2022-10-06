@@ -10,7 +10,7 @@ In the pattern as shown below.
 // Image of computer recipe here
 
 Once you have crafted your computer you will be the only one who may
-execute functions onto it. You can authorize other users as discussed here. // Link
+execute functions onto it. You can authorize other users as discussed [here](https://github.com/KeanBuyst/MCComputers/wiki/Authentation).
 
 ***
 
