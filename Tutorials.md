@@ -37,5 +37,36 @@ After your file now has your code imported into it. You may execute the file by 
 # Basic App
 Now that you know how to upload your code into the computer and execute it. We can start with a more advanced topic.
 
+The difference between terminal applications and Apps is that apps have a graphical part that the code can interact with.
+
+***
+
+In this tutorial we will be creating a visual application that you can interact with. We will use chat based interactions for this application.
+
+First you will have to import a class from `mcc`. This is done by using the import statement within python. `from mcc import PyApp`. This will import the PyApp class that you have to extend with a class named `App`.
+
+Once you have created the class and imported the PyApp class it will look something like this
+
+```python
+from mcc import PyApp
+
+class App(PyApp):
+
+``` 
+The class has to be called `App` otherwise it will not recognise that you are creating a **App** not a **Terminal App**.
+
+Now we have to create the constructor to initialize the class.
+```python
+from mcc import PyApp
+
+class App(PyApp):
+    def __init__(self,view):
+        PyApp.__init__(self,view)
+``` 
+All the function the class contains which you may override.
+* `onRender(self)` get called every time the screen gets refreshed.
+* `input(self,text)` gets called when a chat command gets sent to the computer. (Only authorized users)
+* `onClick(self,x,y)` gets called when a player clicks on the screen. Gets almost exact pixel location of click (All users)
+* `onClose(self)` gets called when the application ends. This is done by typing `end` while connected to computer
 
 # Basic Drone Controller App  
