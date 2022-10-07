@@ -9,4 +9,3 @@ Welcome to the MCComputers wiki!
   * [Basic Terminal App](https://github.com/KeanBuyst/MCComputers/wiki/Tutorials#basic-terminal-app)
   * [Basic App](https://github.com/KeanBuyst/MCComputers/wiki/Tutorials#basic-app)
   * [Basic Drone Controller App](https://github.com/KeanBuyst/MCComputers/wiki/Tutorials#basic-drone-controller-app)
-* [Authentation](https://github.com/KeanBuyst/MCComputers/wiki/Authentation)
