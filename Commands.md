@@ -20,20 +20,10 @@ These commands are typed in normal chat without the usage of a `/`. To cancel a 
 
 ## Commands
 
-Create files. 
-
-`f create` or `file create`
+* `f create` or `file create`. Create files. 
 (e.g. `f create myScript.py`)
-
-Execute python files.
-
-`py` or `python`
+* `py` or `python`. Execute python files.
 (e.g. `py myScript.py`)
-
-Clear screen.
-
-`clear`
-
-Put data from online pastebin into file
-
-`pb {paste-key} {filename}` or `pastebin {paste-key} {filename}` (e.g. `pb XsufW39t myScript.py`)
+* `clear`. Clear screen.
+* `pb {paste-key} {filename}` or `pastebin {paste-key} {filename}`. Put data from online pastebin into file.
+(e.g. `pb XsufW39t myScript.py`)
