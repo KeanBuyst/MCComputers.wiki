@@ -240,5 +240,5 @@ class App(PyApp):
         elif self.stop.isPressed(x,y):
             drone.disable(True)
 ```
-Now see if you can improve on my dig function or try change the dimensions of the hole. If you are looking for a challenge, try and make the drone home back to were is started when you press stop.
+Now see if you can improve on my dig function (make it gravel or sand resistant) or try change the dimensions of the hole. If you are looking for a challenge, try and make the drone home back to were is started when you press stop.
  
