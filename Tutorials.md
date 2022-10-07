@@ -110,4 +110,77 @@ class App(PyApp):
 Now that you have an basic understanding of the way Apps work. We will be creating and App that can start and stop a drone while digging a hole.
 
 For this we will have to import the **Controller** and the **PyApp** from **mcc**. As shown here `from mcc import PyApp, Controller`.
-The controller does not have to be extended. Instead we initialize it our self like so `drone = Controller('drone')` the string argument use is the drones is. You can change a objects ID by using the rename command  
+The controller does not have to be extended. Instead we initialize it our self like so `drone = Controller('drone')` the string argument used is the drones ID. You can change a objects ID by using the [rename](https://github.com/KeanBuyst/MCComputers/wiki/Commands#chat-commands) command.
+
+We will create a simple python class called **Button** this class will have a basic hitbox and will be rendered in the constructor.
+```python
+from mcc import PyApp, Controller
+from java.awt import Color
+
+drone = Controller('drone')
+
+class Button:
+    def __init__(self,view,color,x,y):
+        self.view = view
+        self.x = x
+        self.y = y
+        self.view.drawRect(color,x,y,10,10)
+
+    def isPressed(self,x,y):
+        # bounding box
+        return self.x <= x <= self.x+10 and self.y <= y <= self.y+10
+```
+Now we have to create the **App** class so that we can display the buttons and get the player interactions.
+```python
+from mcc import PyApp, Controller
+from java.awt import Color
+
+drone = Controller('drone')
+
+class Button:
+    def __init__(self,view,color,x,y):
+        self.view = view
+        self.x = x
+        self.y = y
+        self.view.drawRect(color,x,y,10,10)
+
+    def isPressed(self,x,y):
+        # bounding box
+        return self.x <= x <= self.x+10 and self.y <= y <= self.y+10
+
+
+class App(PyApp):
+    def __init__(self,view):
+        PyApp.__init__(self,view)
+        self.start = Button(view,Color.YELLOW,view.getWidth()/2-10,30)
+        self.stop = Button(view,Color.RED,view.getWidth()/2-10,60)
+
+    def onClick(self,x,y):
+        if self.start.isPressed(x,y):
+            drone.enable()
+            dig()
+        elif self.stop.isPressed(x,y):
+            drone.disable(True)
+```
+We set the `x` and `y` of the buttons to be in the middle of the screen by the usage of half the screens width `-10` for the width of the buttons. With a some what centre height.
+
+We also introduce two new functions `drone.enable()` and `drones.disable(True)`.
+
+There are meny different controller functions.
+* `enable()` starts up drone. No functions will work if the drone isn't enabled
+* `disable()` and `disable(force)` This will disable the drone. The boolean is if we will force an immediate stop or if it will only stop after all other functions are complete.
+* `move()` moves drone 1 block in current direction.
+* `destroy()` breaks block infront of it.
+* `setDirection(direction)` sets the drones direction. Only input 1 character.
+  * `'N'` north
+  * `'S'` south
+  * `'W'` west
+  * `'E'` east
+  * `'D'` down
+  * `'U'` up
+* `turnLeft()` turns drone left. (Doesn't work for **up** or **down**)
+* `turnRight()` turns drone right. (Doesn't work for **up** or **down**)
+
+
+
+ 
