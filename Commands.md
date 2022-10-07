@@ -10,6 +10,8 @@ Once you have connected to the computer you can type in normal chat to send comm
 
 To rename (change ID) of computer use the `/comp rename {id} {to}` command.
 
+For the authentication of a player use `/comp auth {id} {player name}` 
+
 # Terminal Commands
 
 These commands occur within the computer itself. An connection to your computer is required.
