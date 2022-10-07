@@ -69,4 +69,41 @@ All the function the class contains which you may override.
 * `onClick(self,x,y)` gets called when a player clicks on the screen. Gets almost exact pixel location of click (All users)
 * `onClose(self)` gets called when the application ends. This is done by typing `end` while connected to computer
 
+For this application we will only override `input`.
+As shown below.
+```python
+from mcc import PyApp
+
+class App(PyApp):
+    def __init__(self,view):
+        PyApp.__init__(self,view)
+
+    def input(self,text):
+```
+With the `self` variable we can access the `view` of the screen. This allows us to call drawing functions.
+
+All drawing functions
+* `setPixel(x,y,color)`
+* `getPixel(x,y)`
+* `drawRect(color,x,y,width,height)`
+* `fill(color)`
+* `drawText(text,x,y)`
+* `getWidth()`
+* `getHeight()`
+
+There is also a more complex methord know as `shiftUp(amount)` this allows you to shift all the pixels in the screen up by a given amount.
+
+Lets for this basic program make the screen turn red once you input any text. For this we will have to import the `java.awt.Color` class. Other Java classes can also be imported but they must be in the permit list in the config.
+```python
+from mcc import PyApp
+from java.awt import Color
+
+class App(PyApp):
+    def __init__(self,view):
+        PyApp.__init__(self,view)
+
+    def input(self,text):
+        self.view.fill(Color.RED)
+```
+
 # Basic Drone Controller App  
