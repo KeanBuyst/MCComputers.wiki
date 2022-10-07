@@ -10,7 +10,7 @@ In the pattern as shown below.
 ![](https://cdn.discordapp.com/attachments/755814840995414121/1027881404673048576/computer-recipe.PNG)
 
 Once you have crafted your computer you will be the only one who may
-execute functions onto it. You can authorize other users as discussed [here](https://github.com/KeanBuyst/MCComputers/wiki/Authentation).
+execute functions onto it. You can authorize other users as discussed [here](https://github.com/KeanBuyst/MCComputers/wiki/Commands).
 
 ***
 
