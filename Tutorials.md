@@ -2,6 +2,19 @@ All scripts have to be written in python. MCComputers doesn't use **CPython** as
 
 This tutorial will not teach you python and it would be preferred if you have some prior python knowledge. Python's documentation can be found [here](https://docs.python.org/3.7/tutorial/index.html).
 
+# Setup
+First you need to create your file within your MC computer.
+This can be done by running the command `f create myScript.py`.
+Remember file types are imported. Don't forget the `.py`
+
+After you have created the file in your MC computer. You may also create a file inside your IRL (in real life) computer.
+To write the code inside. You may also just write the code directly into a pastebin if you wish.
+
+## Pastebin
+After you have written this code into any file. You must save the code into a [pastebin](https://pastebin.com/) to upload it into a MC file.
+
+Once you have pasted your code into the pastebin. You must use the pastebin command in the terminal of your MC computer to upload the contents of the pastebin into a file you have created. Minecraft computer commands can be found [here](https://github.com/KeanBuyst/MCComputers/wiki/Commands).
+
 # Basic Terminal App
 This is the most basic type of application that can be created.
 This is no different to every basic python application.
@@ -19,13 +32,10 @@ print(z)
 Then they are multiplied and put into a variable called **z**.
 We then output the value of **z** to the screen.
 
-## Pastebin
-After you have written this code into any file. You must save the code into a [pastebin](https://pastebin.com/) to upload it into a file.
-
-Once you have pasted your code into the pastebin. You must use the pastebin command in the terminal of your MC computer to upload the contents of the pastebin into a file you have created. Minecraft computer commands can be found here.
+After your file now has your code imported into it. You may execute the file by running `py {filename}`
 
 # Basic App
-
+Now that you know how to upload your code into the computer and execute it. We can start with a more advanced topic.
 
 
 # Basic Drone Controller App  
