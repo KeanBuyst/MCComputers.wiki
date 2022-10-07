@@ -158,7 +158,6 @@ class App(PyApp):
     def onClick(self,x,y):
         if self.start.isPressed(x,y):
             drone.enable()
-            dig()
         elif self.stop.isPressed(x,y):
             drone.disable(True)
 ```
@@ -181,6 +180,65 @@ There are meny different controller functions.
 * `turnLeft()` turns drone left. (Doesn't work for **up** or **down**)
 * `turnRight()` turns drone right. (Doesn't work for **up** or **down**)
 
+Now lets add the function that digs the hole
+
+```python
+from mcc import PyApp, Controller
+from java.awt import Color
+
+drone = Controller('drone')
+
+def dig():
+    for y in range(10):
+        drone.setDirection('D')
+        drone.destroy()
+        drone.move()
+        drone.setDirection('N')
+        for x in range(5): # 5x2 cause 2 for loops
+            for z in range(10):
+                drone.destroy()
+                drone.move()
+            drone.turnLeft()
+            drone.destroy()
+            drone.move()
+            drone.turnLeft()
+            for z in range(10):
+                drone.destroy()
+                drone.move()
+            drone.turnRight()
+            drone.destroy()
+            drone.move()
+            drone.turnRight()
+        # Homing
+        drone.setDirection('E')
+        for h in range(10):
+            drone.move()
+        
+
+class Button:
+    def __init__(self,view,color,x,y):
+        self.view = view
+        self.x = x
+        self.y = y
+        self.view.drawRect(color,x,y,10,10)
+
+    def isPressed(self,x,y):
+        # bounding box
+        return self.x <= x <= self.x+10 and self.y <= y <= self.y+10
 
 
+class App(PyApp):
+    def __init__(self,view):
+        PyApp.__init__(self,view)
+        self.start = Button(view,Color.YELLOW,view.getWidth()/2-10,30)
+        self.stop = Button(view,Color.RED,view.getWidth()/2-10,60)
+
+    def onClick(self,x,y):
+        if self.start.isPressed(x,y):
+            drone.enable()
+            dig()
+        elif self.stop.isPressed(x,y):
+            drone.disable(True)
+```
+Now see if you can improve on my dig function or try change the dimensions of the hole. If you are looking for a challenge, try and make the drone home back to were is started when you press stop.
  
