@@ -107,3 +107,7 @@ class App(PyApp):
 ```
 
 # Basic Drone Controller App  
+Now that you have an basic understanding of the way Apps work. We will be creating and App that can start and stop a drone while digging a hole.
+
+For this we will have to import the **Controller** and the **PyApp** from **mcc**. As shown here `from mcc import PyApp, Controller`.
+The controller does not have to be extended. Instead we initialize it our self like so `drone = Controller('drone')` the string argument use is the drones is. You can change a objects ID by using the rename command  
