@@ -170,6 +170,7 @@ There are meny different controller functions.
 * `disable()` and `disable(force)` This will disable the drone. The boolean is if we will force an immediate stop or if it will only stop after all other functions are complete.
 * `move()` moves drone 1 block in current direction.
 * `destroy()` breaks block infront of it.
+* `isAir(direction)` checks if block in direction is air. Only input 1 character.
 * `setDirection(direction)` sets the drones direction. Only input 1 character.
   * `'N'` north
   * `'S'` south
@@ -177,6 +178,7 @@ There are meny different controller functions.
   * `'E'` east
   * `'D'` down
   * `'U'` up
+* `getDirection()` returns a character representing the direction.
 * `turnLeft()` turns drone left. (Doesn't work for **up** or **down**)
 * `turnRight()` turns drone right. (Doesn't work for **up** or **down**)
 
