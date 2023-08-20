@@ -27,3 +27,4 @@ These commands are typed in normal chat without the usage of a `/`. To cancel a 
 * `clear`. Clear screen.
 * `pb {paste-key} {filename}` or `pastebin {paste-key} {filename}`. Put data from online pastebin into file.
 (e.g. `pb XsufW39t myScript.py`)
+* `ls` or `dir`. List all files.
