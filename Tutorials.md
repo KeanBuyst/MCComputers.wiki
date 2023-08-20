@@ -181,6 +181,10 @@ There are meny different controller functions.
 * `getDirection()` returns a character representing the direction.
 * `turnLeft()` turns drone left. (Doesn't work for **up** or **down**)
 * `turnRight()` turns drone right. (Doesn't work for **up** or **down**)
+* `hasInventory()` returns true if the controlled object has an inventory.
+* `areSlotsFull()` if every slot contains a item it will return true, else false.
+* `getAmountOf(material)` gets the amount of a given material in the inventory. (e.g. `IRON_TRAPDOOR`)
+* `getMaterialAt(slot)` returns the material at a given slot number. (from 0 up)
 
 Now lets add the function that digs the hole
 
