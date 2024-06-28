@@ -63,7 +63,7 @@ class App(PyApp):
     def __init__(self,view):
         PyApp.__init__(self,view)
 ``` 
-All the function the class contains which you may override.
+All the functions in the class which you may override.
 * `onRender(self)` get called every time the screen gets refreshed.
 * `input(self,text)` gets called when a chat command gets sent to the computer. (Only authorized users)
 * `onClick(self,x,y)` gets called when a player clicks on the screen. Gets almost exact pixel location of click (All users)
@@ -246,5 +246,5 @@ class App(PyApp):
         elif self.stop.isPressed(x,y):
             drone.disable(True)
 ```
-Now see if you can improve on my dig function (make it gravel or sand resistant) or try change the dimensions of the hole. If you are looking for a challenge, try and make the drone home back to were is started when you press stop.
+Now see if you can improve on my dig function (make it gravel or sand resistant) or try change the dimensions of the hole. If you are looking for a challenge, try and make the drone home back to where it started or when you press stop.
  
